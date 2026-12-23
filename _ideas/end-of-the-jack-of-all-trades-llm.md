@@ -1,9 +1,10 @@
 ---
 title: "The end of the jack of all trades LLM?"
 captured: 2026-12-22
-status: drafting
+status: published
 thesis: "The jack of all trades isn't dead, but the default model might be: pick the model by task and test it on your own work."
 source: "Weekly Anthropic update session, Claude Opus 5.6 and Sonnet 5.6 release."
+url: "https://merlineck.github.io/blog/2026/12/22/end-of-the-jack-of-all-trades-llm/"
 ---
 
 ## Notes
