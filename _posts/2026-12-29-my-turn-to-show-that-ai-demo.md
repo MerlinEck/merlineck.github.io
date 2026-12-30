@@ -1,14 +1,18 @@
 ---
+layout: post
 title: "Now it is my turn to show that awesome AI demo"
 description: "I built a demo in one evening that draws a process map while I talk. Turning it into something people can use at work will take a lot longer."
-status: drafting
-register: essay
-ai_draft: true
+image: /assets/images/my-turn-to-show-that-ai-demo-1.jpg
 ---
 
 Now it is my turn to show that awesome AI demo. I talk, and a process map draws itself.
 
-[Video: Live Process Map demo, 1:40]
+<div>
+<video controls playsinline preload="metadata" poster="/assets/images/my-turn-to-show-that-ai-demo-1.jpg" style="width: 100%; height: auto;" aria-label="Screen recording of the Live Process Map demo: a cooking process is drawn as a swimlane map while I describe it out loud.">
+  <source src="/assets/videos/live-process-map.mp4" type="video/mp4">
+  <a href="/assets/videos/live-process-map.mp4">Watch the Live Process Map demo (1:40)</a>
+</video>
+</div>
 
 In the video I describe how I cook a meal: select a recipe, check for the ingredients, go by the store if something is missing, start cooking. The map shows up while I am still thinking about the next step. I ask for two swim lanes, one for at home and one for at the store, and the steps move where they belong. I put this together in one evening, and it is a dream of mine come true.
 
